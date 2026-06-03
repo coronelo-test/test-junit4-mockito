@@ -11,7 +11,7 @@ En el código "a" lo llamamos parte1, "b" lo llamamos parte2, "+" o "-" es el op
 
 ## Requerimientos
 
-Usar JUnit4 y Mockito
+Usar JUnit4 y Mockito: https://blog.softtek.com/es/testing-unitario
 
 ---
 
